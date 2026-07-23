@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b4f61ce06084154ea7df16bdbaacfdb, type: 3}
+  m_Name: FoodDatabase
+  m_EditorClassIdentifier: 
+  foods:
+  - {fileID: 11400000, guid: 01594b8dbcae0d9429aedb67720c5d2b, type: 2}
+  - {fileID: 11400000, guid: e80adc1286d8b634ab12af853b667cd4, type: 2}
+  - {fileID: 11400000, guid: ec65f3b64d490ca4b9d4e0f7aec2cefb, type: 2}
+  - {fileID: 11400000, guid: cfefb268bd7f41749856516041ee8f87, type: 2}
+  - {fileID: 11400000, guid: 8c7fbf1b94c2cd2449f2b7d8cfdd859b, type: 2}
+  - {fileID: 11400000, guid: 60c4178de3d069b4d812278c37e35b0c, type: 2}
+  - {fileID: 11400000, guid: f37da6a6c802a3b44b957d49b9afa2a1, type: 2}
+  - {fileID: 11400000, guid: a1ab768a57293ad4397fa1221941d72c, type: 2}
+  - {fileID: 11400000, guid: 4d3b2f9ecea576748b6c11aa82b451a1, type: 2}
+  - {fileID: 11400000, guid: da7f57b49d58130439d6ced56a295610, type: 2}
+  - {fileID: 11400000, guid: 98ecf7b80a42027468e396a0fd7e39df, type: 2}
+  - {fileID: 11400000, guid: 7b7ce048b61c51e429a4eaf85f402ee8, type: 2}

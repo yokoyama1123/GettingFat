@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8c85af52bba304c468e7c87e0993133d, type: 3}
+  m_Name: Food_MeatBall
+  m_EditorClassIdentifier: 
+  id: food_meatball_07
+  displayName: "\u30DF\u30FC\u30C8\u30DC\u30FC\u30EB"
+  prefab: {fileID: 1000010154009144, guid: 0ba895ba2fb0b824798ba01dd8206fe7, type: 3}
+  scoreValue: 100
+  eatSE: {fileID: 8300000, guid: 92c4d3e9a4b27e744bf06d79df356a3e, type: 3}
+  eatSEVolume: 0.8
+  prefabLocalScale: {x: 20, y: 20, z: 20}
